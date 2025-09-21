@@ -1,0 +1,11 @@
+.cart-container {
+  display: flex;
+  gap: 20px;
+  margin: 20px;
+}
+.cart-container img {
+  width: 100px;
+}
+.cart-container button {
+  margin: 10px;
+}
